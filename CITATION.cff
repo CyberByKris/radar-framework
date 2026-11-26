@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use RADAR, please cite the authoritative publication below."
+title: "RADAR: A Reference Architecture for Governed and Accountable Agentic AI Systems"
+type: dataset
+authors:
+  - family-names: Boehm
+    given-names: Kris
+    orcid: "https://orcid.org/0009-0007-5973-9781"
+version: "1.0"
+date-released: "2026-11-26"
+doi: "10.5281/zenodo.24569653"
+url: "https://cyberbykris.com/radar/"
+repository-code: "https://github.com/CyberByKris/radar-framework"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  authors:
+    - family-names: Boehm
+      given-names: Kris
+      orcid: "https://orcid.org/0009-0007-5973-9781"
+  title: "RADAR: A Reference Architecture for Governed and Accountable Agentic AI Systems"
+  version: "1.0"
+  date-released: "2026-11-26"
+  publisher:
+    name: CyberByKris
+  doi: "10.5281/zenodo.24569653"
+  url: "https://doi.org/10.5281/zenodo.24569653"
