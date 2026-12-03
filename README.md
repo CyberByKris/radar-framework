@@ -65,6 +65,12 @@ Classification depends on actual impact, including asset criticality, sensitivit
 - [All published versions](https://doi.org/10.5281/zenodo.24569652)
 - [CyberByKris RADAR Research Center](https://cyberbykris.com/radar/)
 
+## Research reference registry
+
+The [`research/reference-registry.json`](research/reference-registry.json) file is the authoritative source for independently maintained external research references and RADAR architectural alignment assessments. External sources remain distinct from original RADAR research and formal framework publications; inclusion does not imply endorsement or independent validation.
+
+The dependency-free generator validates registry metadata and produces the static CyberByKris registry pages, per-reference assessments, public JSON, sitemap entries and LinkedIn approval packages. See [`research/README.md`](research/README.md) for the repeatable workflow.
+
 ## Research limitations
 
 RADAR is an independent proposed conceptual reference architecture. It is not a commercial product, certified security solution, production-validated implementation, or formally adopted industry standard. Its effectiveness depends on implementation coverage, policy quality, identity integrity, telemetry reliability, and organizational governance.

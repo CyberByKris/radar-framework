@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "registry_title": "RADAR Research Reference Registry",
+  "maintainer": "CyberByKris",
+  "last_updated": "2026-12-03",
+  "disclaimer": "External references are maintained for research comparison and architectural analysis. Inclusion does not imply that a source endorses RADAR, independently validates RADAR, or has evaluated a RADAR implementation. Relationship classifications describe CyberByKris's documented assessment of conceptual alignment.",
+  "references": [
+    {
+      "reference_id": "RADAR-REF-2026-001",
+      "publication_title": "Securing Your Invisible Workforce of Non-Human Identities",
+      "publisher": "ISC2",
+      "contributors": [
+        {
+          "name": "Dhivya Balasubramanian",
+          "role": "Conference presenter; Cybersecurity Manager, Southwest Airlines"
+        },
+        {
+          "name": "Vikas Gattu",
+          "role": "Conference presenter; Tech Lead, Southwest Airlines"
+        }
+      ],
+      "publication_date": "2026-11-25",
+      "review_date": "2026-12-03",
+      "canonical_source_url": "https://www.isc2.org/insights/2026/11/isc2-security-congress-2026-securing-your-invisible-workforce-of-non-human-identities",
+      "doi": null,
+      "source_classification": "Professional association article summarizing a conference session and live demonstration",
+      "relationships_to_radar": [
+        "Complementary",
+        "Partial alignment",
+        "Identifies research gaps"
+      ],
+      "architectural_principles_addressed": [
+        "Explicit authority",
+        "Least privilege",
+        "Continuous verification",
+        "Accountability",
+        "Protected audit and execution telemetry"
+      ],
+      "research_summary": "The ISC2 article summarizes a Security Congress session on governing non-human identities such as service accounts, workload identities, build runners and AI agents. It describes how credential exposure can propagate through connected systems and emphasizes inventory, named ownership, secrets protection, short-lived credentials, workload identity federation, least privilege, behavioral detection and complete incident response. The article also distinguishes successful authentication from legitimate use and warns against allowing AI agents to impersonate human or non-human identities.",
+      "architectural_implications": [
+        "A reliable inventory of non-human identities, their purposes and accountable owners is a prerequisite for the identity and ownership state proposed in the RADAR Agent Trust Center.",
+        "Distinct workload identities and delegated, scoped credentials support RADAR's separation of initiating user, orchestrator, specialist and actual executor.",
+        "The article's warning that a valid token does not prove legitimate use reinforces RADAR's separation of authentication, policy authorization and execution-time enforcement.",
+        "Detection and response guidance supports RADAR's requirement for protected execution telemetry, anomaly detection, revocation and recovery validation.",
+        "The credential-compromise scenarios identify a future RADAR research need: more explicit lifecycle and acceptance-test guidance for non-human identities across CI/CD, service accounts and AI agents."
+      ],
+      "limitations_or_conflicting_findings": [
+        "The source is an ISC2 editorial summary of a conference session and demonstration, not a peer-reviewed empirical validation study.",
+        "The article reports that presenters cited a 2025 study claiming some organizations have 144 non-human identities for every human identity, but the visible article does not identify that study; this registry does not treat the ratio as independently verified.",
+        "The source does not mention, evaluate or endorse RADAR and provides no evidence about RADAR implementation effectiveness.",
+        "The article concentrates on non-human identity governance and incident defense; it does not address the complete RADAR lifecycle for evidence provenance, per-action human authorization or risk-classified execution."
+      ],
+      "framework_impact": "No change to the published RADAR v1.0.0 framework or artifacts. The source provides complementary operational context for identity, delegation, least privilege, telemetry and accountability. It also identifies candidate topics for a future, separately governed research revision: non-human identity lifecycle state, credential-chain dependency mapping and explicit acceptance tests for agent impersonation and token misuse.",
+      "review_status": "Approved",
+      "social_media": {
+        "linkedin_company_announcement": "CyberByKris has added a new external research assessment to the RADAR Research Reference Registry.\n\nISC2's article, ‘Securing Your Invisible Workforce of Non-Human Identities,’ examines the governance and security of service accounts, workload identities, build runners and AI agents. Its emphasis on distinct identity, named ownership, least privilege, scoped credentials, behavioral detection and complete incident response is conceptually consistent with several RADAR principles.\n\nThis assessment documents complementary and partial alignment. It does not imply ISC2 endorsement or independent validation of RADAR.\n\nRead the assessment: https://cyberbykris.com/radar/research-alignment/radar-ref-2026-001/",
+        "technical_summary": "The ISC2 source highlights a central agentic-security problem: authentication alone cannot establish that a non-human identity is acting legitimately. Inventory, ownership, scoped and short-lived credentials, workload identity federation, least privilege, behavioral telemetry, revocation and recovery are necessary to contain credential compromise across connected systems.",
+        "radar_relationship_summary": "The source complements RADAR's identity, delegation, least-privilege, continuous-verification, accountability and protected-telemetry principles. Alignment is conceptual rather than empirical: the source did not evaluate RADAR, and no RADAR implementation was tested.",
+        "canonical_assessment_url": "https://cyberbykris.com/radar/research-alignment/radar-ref-2026-001/",
+        "hashtags": [
+          "#Cybersecurity",
+          "#AgenticAI",
+          "#IdentitySecurity",
+          "#AIGovernance",
+          "#ZeroTrust"
+        ],
+        "personal_repost_commentary": "Non-human identity governance is becoming inseparable from agentic AI security. This ISC2 session summary reinforces why identity, delegated authority and actual execution must remain distinguishable. I documented where the source complements RADAR—and where it does not constitute validation—in the first entry of the RADAR Research Reference Registry."
+      }
+    }
+  ]
+}
