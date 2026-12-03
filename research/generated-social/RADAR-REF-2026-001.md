@@ -3,7 +3,7 @@
 
 **Reference:** Securing Your Invisible Workforce of Non-Human Identities
 
-**Status:** Approved
+**Status:** LinkedIn ready
 
 **Canonical assessment:** https://cyberbykris.com/radar/research-alignment/radar-ref-2026-001/
 
