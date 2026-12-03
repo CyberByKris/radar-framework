@@ -83,6 +83,15 @@ For security concerns, use GitHub's private vulnerability reporting when availab
 
 ## Author and license
 
-RADAR was authored by [Kris Boehm, CISSP](https://orcid.org/0009-0007-5973-9781) and published by [CyberByKris](https://cyberbykris.com/).
+**Kris Boehm, CISSP**
+
+Founder, CyberByKris<br>
+Independent Cybersecurity &amp; AI Governance Researcher
+
+ORCID: https://orcid.org/0009-0007-5973-9781
+
+Research Center: https://cyberbykris.com/radar/
+
+Published Research: https://doi.org/10.5281/zenodo.24569653
 
 Copyright © 2026 Kris Boehm. The published research documentation and approved diagram are licensed under the [Creative Commons Attribution 4.0 International License](LICENSE).
