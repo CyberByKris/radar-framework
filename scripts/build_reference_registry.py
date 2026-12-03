@@ -62,6 +62,11 @@ REQUIRED_REFERENCE_FIELDS = {
     "social_media",
 }
 
+OPTIONAL_REFERENCE_FIELDS = {
+    "linkedin_publication_date",
+    "linkedin_post_url",
+}
+
 REQUIRED_SOCIAL_FIELDS = {
     "linkedin_company_announcement",
     "technical_summary",
@@ -159,7 +164,7 @@ def validate_registry(registry: object) -> dict:
             fail(f"{prefix} must be an object")
 
         missing = REQUIRED_REFERENCE_FIELDS - reference.keys()
-        extra = reference.keys() - REQUIRED_REFERENCE_FIELDS
+        extra = reference.keys() - REQUIRED_REFERENCE_FIELDS - OPTIONAL_REFERENCE_FIELDS
         if missing:
             fail(f"{prefix} is missing: {', '.join(sorted(missing))}")
         if extra:
@@ -229,6 +234,16 @@ def validate_registry(registry: object) -> dict:
         status = reference["review_status"]
         if status not in STATUSES:
             fail(f"{prefix}.review_status has unsupported value: {status}")
+
+        linkedin_publication_date = reference.get("linkedin_publication_date")
+        linkedin_post_url = reference.get("linkedin_post_url")
+        if status == "LinkedIn published":
+            if linkedin_publication_date is None or linkedin_post_url is None:
+                fail(f"{reference_id} LinkedIn published status requires publication date and post URL")
+            parse_date(linkedin_publication_date, f"{prefix}.linkedin_publication_date")
+            require_https_url(linkedin_post_url, f"{prefix}.linkedin_post_url")
+        elif linkedin_publication_date is not None or linkedin_post_url is not None:
+            fail(f"{reference_id} LinkedIn publication metadata requires LinkedIn published status")
 
         social = reference["social_media"]
         if not isinstance(social, dict):
@@ -469,11 +484,23 @@ def render_detail(reference: dict) -> str:
             "identifier": "https://doi.org/10.5281/zenodo.24569653",
         },
     }
+    if reference.get("linkedin_post_url"):
+        schema["sameAs"] = reference["linkedin_post_url"]
     doi_value = (
         f'<a href="https://doi.org/{esc(reference["doi"])}">{esc(reference["doi"])}</a>'
         if reference["doi"]
         else "No DOI identified"
     )
+    linkedin_metadata = ""
+    linkedin_action = ""
+    if reference.get("linkedin_publication_date") and reference.get("linkedin_post_url"):
+        linkedin_metadata = (
+            f'<div><dt>LinkedIn publication date</dt><dd>{esc(format_date(reference["linkedin_publication_date"]))}</dd></div>'
+        )
+        linkedin_action = (
+            f'<a class="button button--secondary" href="{esc(reference["linkedin_post_url"])}" '
+            'target="_blank" rel="noopener noreferrer">View LinkedIn post</a>'
+        )
     return (
         common_head(
             title=f"{reference_id}: {reference['publication_title']} | CyberByKris",
@@ -509,11 +536,13 @@ def render_detail(reference: dict) -> str:
           <div><dt>Source classification</dt><dd>{esc(reference['source_classification'])}</dd></div>
           <div><dt>DOI</dt><dd>{doi_value}</dd></div>
           <div><dt>Review status</dt><dd><span class="alignment-status">{esc(reference['review_status'])}</span></dd></div>
+          {linkedin_metadata}
         </dl>
         <div class="resource-actions">
           <a class="button button--primary" href="{esc(reference['canonical_source_url'])}" target="_blank" rel="noopener noreferrer">Read the original source</a>
           <a class="button button--secondary" href="/radar/research-alignment/">View all references</a>
           <a class="button button--secondary" href="/radar/">RADAR Research Center</a>
+          {linkedin_action}
         </div>
       </section>
 
@@ -569,6 +598,18 @@ def render_detail(reference: dict) -> str:
 def render_social_markdown(reference: dict) -> str:
     social = reference["social_media"]
     hashtags = " ".join(social["hashtags"])
+    if reference.get("linkedin_publication_date") and reference.get("linkedin_post_url"):
+        publication_record = f"""## Publication record
+
+Published manually on {format_date(reference['linkedin_publication_date'])}.
+
+LinkedIn post: {reference['linkedin_post_url']}
+
+No automated LinkedIn publication action was performed."""
+    else:
+        publication_record = """## Publication control
+
+This package is generated for review. It must not be published automatically. Website deployment and LinkedIn publication require separate explicit authorization."""
     return f"""<!-- Generated from research/reference-registry.json. Do not edit directly. -->
 # {reference['reference_id']} LinkedIn Publication Package
 
@@ -596,9 +637,7 @@ def render_social_markdown(reference: dict) -> str:
 
 {social['personal_repost_commentary']}
 
-## Publication control
-
-This package is generated for review. It must not be published automatically. Website deployment and LinkedIn publication require separate explicit authorization.
+{publication_record}
 """
 
 

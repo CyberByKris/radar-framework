@@ -13,7 +13,7 @@ Inclusion does not mean that a source endorses RADAR, independently validates RA
 1. Verify the canonical source, publication metadata and DOI, if one exists.
 2. Add one object to `reference-registry.json` using the next unique identifier in the form `RADAR-REF-YYYY-NNN`.
 3. Record limitations, conflicting findings and framework impact. Do not treat conceptual alignment as empirical validation.
-4. Add the LinkedIn Company Page draft, technical summary, RADAR relationship summary, canonical assessment URL, hashtags and optional personal repost commentary inside the same record.
+4. Add the LinkedIn Company Page draft, technical summary, RADAR relationship summary, canonical assessment URL, hashtags and optional personal repost commentary inside the same record. After manual publication, record `linkedin_publication_date` and `linkedin_post_url`.
 5. Set `review_status` to the actual lifecycle state. Local preparation does not qualify as `Website published` or `LinkedIn published`.
 6. Generate the static website derivatives:
 
