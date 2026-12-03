@@ -3,7 +3,7 @@
 
 **Reference:** Securing Your Invisible Workforce of Non-Human Identities
 
-**Status:** LinkedIn ready
+**Status:** LinkedIn published
 
 **Canonical assessment:** https://cyberbykris.com/radar/research-alignment/radar-ref-2026-001/
 
@@ -31,6 +31,10 @@ The source complements RADAR's identity, delegation, least-privilege, continuous
 
 Non-human identity governance is becoming inseparable from agentic AI security. This ISC2 session summary reinforces why identity, delegated authority and actual execution must remain distinguishable. I documented where the source complements RADAR—and where it does not constitute validation—in the first entry of the RADAR Research Reference Registry.
 
-## Publication control
+## Publication record
 
-This package is generated for review. It must not be published automatically. Website deployment and LinkedIn publication require separate explicit authorization.
+Published manually on December 3, 2026.
+
+LinkedIn post: https://lnkd.in/p/gjZ7V3UN
+
+No automated LinkedIn publication action was performed.

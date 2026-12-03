@@ -46,6 +46,18 @@ class ReferenceRegistryValidationTests(unittest.TestCase):
         with self.assertRaisesRegex(REGISTRY_MODULE.RegistryValidationError, "unsupported value"):
             REGISTRY_MODULE.validate_registry(candidate)
 
+    def test_linkedin_published_requires_publication_metadata(self):
+        candidate = copy.deepcopy(self.registry)
+        candidate["references"][0].pop("linkedin_post_url")
+        with self.assertRaisesRegex(REGISTRY_MODULE.RegistryValidationError, "requires publication date and post URL"):
+            REGISTRY_MODULE.validate_registry(candidate)
+
+    def test_linkedin_metadata_requires_published_status(self):
+        candidate = copy.deepcopy(self.registry)
+        candidate["references"][0]["review_status"] = "LinkedIn ready"
+        with self.assertRaisesRegex(REGISTRY_MODULE.RegistryValidationError, "requires LinkedIn published status"):
+            REGISTRY_MODULE.validate_registry(candidate)
+
 
 if __name__ == "__main__":
     unittest.main()

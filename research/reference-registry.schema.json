@@ -143,6 +143,8 @@
             "LinkedIn published"
           ]
         },
+        "linkedin_publication_date": { "type": "string", "format": "date" },
+        "linkedin_post_url": { "type": "string", "format": "uri", "pattern": "^https://" },
         "social_media": { "$ref": "#/$defs/socialMedia" }
       }
     }
