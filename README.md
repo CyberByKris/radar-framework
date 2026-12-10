@@ -71,6 +71,10 @@ The [`research/reference-registry.json`](research/reference-registry.json) file 
 
 The dependency-free generator validates registry metadata and produces the static CyberByKris registry pages, per-reference assessments, public JSON, sitemap entries and LinkedIn approval packages. See [`research/README.md`](research/README.md) for the repeatable workflow.
 
+## Implementation research
+
+Implementation case studies evaluate bounded RADAR control claims against observed systems without changing the published RADAR v1.0 specification. See the [implementation research index](research/implementations/README.md). Draft case studies remain unpublished until their recorded review gate is satisfied.
+
 ## Research limitations
 
 RADAR is an independent proposed conceptual reference architecture. It is not a commercial product, certified security solution, production-validated implementation, or formally adopted industry standard. Its effectiveness depends on implementation coverage, policy quality, identity integrity, telemetry reliability, and organizational governance.

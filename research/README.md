@@ -40,3 +40,9 @@ The generator uses only the Python standard library. It validates required field
 - `LinkedIn published`
 
 No lifecycle transition publishes content automatically. Website deployment and LinkedIn publication require separate human authorization.
+
+## Implementation case studies
+
+Implementation studies are maintained separately from the external reference registry and from formal RADAR releases. They document observed controls, failures, corrections and limitations without revising RADAR v1.0.
+
+- [Implementation research index](implementations/README.md)
