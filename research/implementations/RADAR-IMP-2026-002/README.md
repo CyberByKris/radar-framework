@@ -3,7 +3,7 @@
 ## RADAR in Practice: Governed Production Operations and Cross-Domain Validation Through the KrispyMemphis Catalog Manager
 
 **Evidence date:** December 10, 2026<br>
-**Status:** Draft for owner review; not published<br>
+**Status:** Published implementation evidence<br>
 **Implementation baseline:** `7f598da`<br>
 **RADAR baseline:** v1.0; unchanged
 
@@ -22,6 +22,12 @@ This case study documents a local, owner-operated system that prepared, authoriz
 - [References](references.md)
 - [Prepared pull-request text](PULL_REQUEST.md)
 
-## Review boundary
+## Related publication
 
-Local preparation and a local Git commit do not constitute publication. The branch must not be pushed, merged or used for website/social publication without explicit owner approval.
+The implementation findings are synthesized in [RADAR Supplement I: From Reference Architecture to Operational Validation](../../supplements/RADAR-SUP-2026-001.md), published as a separate research report at [doi:10.5281/zenodo.25072520](https://doi.org/10.5281/zenodo.25072520).
+
+The commit-pinned implementation evidence is available at [`d5c49dfe535299e7eea27ffbd2ae904df763706a`](https://github.com/CyberByKris/radar-framework/tree/d5c49dfe535299e7eea27ffbd2ae904df763706a/research/implementations/RADAR-IMP-2026-002).
+
+## Publication boundary
+
+Publication of this sanitized evidence does not constitute certification, independent audit, universal validation or a revision of the RADAR v1.0 specification.

@@ -46,3 +46,10 @@ No lifecycle transition publishes content automatically. Website deployment and 
 Implementation studies are maintained separately from the external reference registry and from formal RADAR releases. They document observed controls, failures, corrections and limitations without revising RADAR v1.0.
 
 - [Implementation research index](implementations/README.md)
+
+## Research supplements
+
+Research supplements synthesize bounded implementation evidence without revising the published RADAR v1.0 specification.
+
+- [Research supplements index](supplements/README.md)
+- [RADAR-SUP-2026-001](supplements/RADAR-SUP-2026-001.md)

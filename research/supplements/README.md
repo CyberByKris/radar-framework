@@ -1,0 +1,9 @@
+# RADAR Research Supplements
+
+Research supplements connect the published RADAR reference architecture to bounded implementation evidence. They are separate publications, not revisions of the RADAR v1.0 specification.
+
+| Research ID | Title | Publication date | Authoritative record |
+|---|---|---|---|
+| [RADAR-SUP-2026-001](RADAR-SUP-2026-001.md) | RADAR: From Reference Architecture to Operational Validation — Supplement I | December 10, 2026 | [doi:10.5281/zenodo.25072520](https://doi.org/10.5281/zenodo.25072520) |
+
+The authoritative publication files and metadata are maintained by Zenodo. Repository summaries and implementation cross-references support navigation and reproducibility; they do not replace the DOI record.
