@@ -62,8 +62,19 @@ Classification depends on actual impact, including asset criticality, sensitivit
 - [Complete white paper (PDF)](publications/RADAR_v1.0_White_Paper.pdf)
 - [Complete white paper (Markdown)](docs/RADAR_v1.0_White_Paper.md)
 - [Authoritative Zenodo publication](https://doi.org/10.5281/zenodo.24569653)
+- [RADAR Supplement I: From Reference Architecture to Operational Validation](research/supplements/RADAR-SUP-2026-001.md)
+- [Authoritative Supplement I publication on Zenodo](https://doi.org/10.5281/zenodo.25072520)
 - [All published versions](https://doi.org/10.5281/zenodo.24569652)
 - [CyberByKris RADAR Research Center](https://cyberbykris.com/radar/)
+
+## Research publications
+
+| Publication | Version | Date | Authoritative record |
+|---|---:|---|---|
+| *RADAR: A Reference Architecture for Governed and Accountable Agentic AI Systems* | 1.0 | November 26, 2026 | [doi:10.5281/zenodo.24569653](https://doi.org/10.5281/zenodo.24569653) |
+| *RADAR: From Reference Architecture to Operational Validation — Supplement I* | 1.0.0 | December 10, 2026 | [doi:10.5281/zenodo.25072520](https://doi.org/10.5281/zenodo.25072520) |
+
+Supplement I is a distinct research report related to, but not a new version of, the original RADAR publication. The RADAR v1.0 specification and its DOI-linked artifacts remain unchanged.
 
 ## Research reference registry
 
@@ -73,7 +84,7 @@ The dependency-free generator validates registry metadata and produces the stati
 
 ## Implementation research
 
-Implementation case studies evaluate bounded RADAR control claims against observed systems without changing the published RADAR v1.0 specification. See the [implementation research index](research/implementations/README.md). Draft case studies remain unpublished until their recorded review gate is satisfied.
+Implementation case studies evaluate bounded RADAR control claims against observed systems without changing the published RADAR v1.0 specification. See the [implementation research index](research/implementations/README.md) and [research supplements index](research/supplements/README.md).
 
 ## Research limitations
 
