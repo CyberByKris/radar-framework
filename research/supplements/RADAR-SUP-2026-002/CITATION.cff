@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite the technical report in preferred-citation.
+title: 'When AI Capabilities Outpace Enterprise Governance: Preventing Unauthorized
+  Expansion of Agent Authority in Continuously Evolving AI Systems'
+authors:
+- family-names: Boehm
+  given-names: Kris
+  orcid: https://orcid.org/0009-0007-5973-9781
+version: 1.0.0
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: 'When AI Capabilities Outpace Enterprise Governance: Preventing Unauthorized
+    Expansion of Agent Authority in Continuously Evolving AI Systems'
+  authors:
+  - family-names: Boehm
+    given-names: Kris
+    orcid: https://orcid.org/0009-0007-5973-9781
+  year: 2026
+  doi: 10.5281/zenodo.25399477
+  number: RADAR-SUP-2026-002
+  institution:
+    name: CyberByKris Independent Research
