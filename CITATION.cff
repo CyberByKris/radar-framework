@@ -25,3 +25,22 @@ preferred-citation:
     name: CyberByKris
   doi: "10.5281/zenodo.24569653"
   url: "https://doi.org/10.5281/zenodo.24569653"
+references:
+  - type: report
+    authors:
+      - family-names: Boehm
+        given-names: Kris
+        orcid: "https://orcid.org/0009-0007-5973-9781"
+    title: "When AI Capabilities Outpace Enterprise Governance: Preventing Unauthorized Expansion of Agent Authority in Continuously Evolving AI Systems"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25399477"
+  - type: report
+    authors:
+      - family-names: Boehm
+        given-names: Kris
+        orcid: "https://orcid.org/0009-0007-5973-9781"
+    title: "RADAR Supplement III — From Policy to Enforcement: Independent Runtime Authorization in Agentic AI Systems"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25498778"
+    date-released: 2026-12-21
+    url: "https://doi.org/10.5281/zenodo.25498778"
