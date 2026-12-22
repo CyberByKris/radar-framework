@@ -19,6 +19,8 @@ Agentic AI introduces a security problem distinct from generated-content accurac
 
 The central proposition is that **intelligence and operational authority are separate concerns**. A persuasive explanation is not proof of correctness, and a correct conclusion is not permission to act.
 
+RADAR complements commercial AI security platforms. It defines how identity and authorization, content inspection, policy enforcement, execution and resource controls, network security, and audit evidence work together to keep operational effects within an explicitly authorized purpose. Commercial platforms can provide individual or integrated controls. RADAR calls for revalidating their coverage as models, tools, infrastructure, and dependencies change.
+
 ## The governance problem
 
 Human review of every operation creates delay and fatigue. Unrestricted autonomy creates unacceptable exposure to erroneous reasoning, compromised inputs, and excessive privilege. RADAR addresses this gap with bounded autonomy: preauthorized actions inside independently enforced limits, with escalation when those limits are exceeded.
