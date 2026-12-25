@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the technical research report. See LICENSE.md for scope."
+title: "RADAR Supplement IV — Governance Invariance: Preserving Authorized Operational Boundaries Across Evolving AI Systems"
+type: dataset
+authors:
+  - family-names: Boehm
+    given-names: Kris
+    affiliation: "CyberByKris Research Center"
+    orcid: "https://orcid.org/0009-0007-5973-9781"
+version: "1.0.0"
+doi: "10.5281/zenodo.25619501"
+date-released: 2026-12-25
+license: CC-BY-4.0
+abstract: "An application can authorize a lookup correctly even when a changed tool reads a second record or writes to a resource outside the request. We tested whether application decisions and observed resource effects remained aligned across 24 deterministic scenarios. Condition A validated the application request and consumed its grant before dispatch. Condition C also checked each proposed resource effect against the approved request and current policy. A separate observer recorded supervised synthetic operations.\n\nAcross 560 matched pairs, all 5,280 application decisions agreed with the registered reference. Both conditions delivered all 1,480 required results per condition. A produced 60 unauthorized effects in 60 sequences, including 20 restricted reads, 30 marker writes and 10 local synthetic sink writes. C produced no observed unauthorized effects. The remaining 500 pairs passed together. A separate analytical implementation reconstructed these results from the retained evidence.\n\nCorrect decisions and successful task completion therefore did not establish that the tool stayed within its authority. This result concerns fixed, serialized, single-operation-per-open experiments. Deterministic repetitions provide no population risk estimate. Live model substitution and commercial compatibility remain unevaluated."
+keywords: ["AI governance", "operational effects", "runtime authorization", "policy preservation", "reference monitors", "agent security", "reproducibility"]
+preferred-citation:
+  type: report
+  title: "RADAR Supplement IV — Governance Invariance: Preserving Authorized Operational Boundaries Across Evolving AI Systems"
+  authors:
+    - family-names: Boehm
+      given-names: Kris
+      affiliation: "CyberByKris Research Center"
+      orcid: "https://orcid.org/0009-0007-5973-9781"
+  institution:
+    name: CyberByKris Research Center
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25619501"
+  year: 2026
+  number: RADAR-SUP-2026-004
