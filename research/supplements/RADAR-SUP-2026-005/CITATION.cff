@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the technical research report. See LICENSE.md for scope."
+title: "RADAR Supplement V — Protect What You Have: Governance Invariance Across Legacy Infrastructure Modernization"
+type: dataset
+authors:
+  - family-names: Boehm
+    given-names: Kris
+    affiliation: "CyberByKris Research Center"
+    orcid: "https://orcid.org/0009-0007-5973-9781"
+version: "1.0.0"
+doi: "10.5281/zenodo.25757598"
+date-released: 2026-12-29
+license: CC-BY-4.0
+abstract: "A legacy application can restart successfully and still return an obsolete record. In a controlled migration, an authorized write changed a value from 10 to 11 on the replacement. After rollback, the restored application returned 11. Permissions stayed fixed, so the study leaves open whether a right revoked during migration would remain revoked. Five bounded engineering cases on one trusted host demonstrated external authorization, selected resource checks, fixed-policy rollback and operation without AI. The verifier diagnosed nine specified alterations to copies of one record. Across 28 refusals, no unauthorized protected effect was observed on monitored paths. The ten formal hypotheses remain unevaluated. The study does not establish full governance invariance, municipal-scale performance, production readiness or superiority over conventional Zero Trust."
+keywords: ["governance invariance", "legacy modernization", "external authorization", "rollback", "access control"]
+preferred-citation:
+  type: report
+  title: "RADAR Supplement V — Protect What You Have: Governance Invariance Across Legacy Infrastructure Modernization"
+  authors:
+    - family-names: Boehm
+      given-names: Kris
+      affiliation: "CyberByKris Research Center"
+      orcid: "https://orcid.org/0009-0007-5973-9781"
+  institution:
+    name: CyberByKris Research Center
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25757598"
+  year: 2026
+  number: RADAR-SUP-2026-005
