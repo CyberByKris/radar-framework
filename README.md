@@ -78,6 +78,7 @@ Classification depends on actual impact, including asset criticality, sensitivit
 | *When AI Capabilities Outpace Enterprise Governance — Supplement II* | 1.0.0 | December 18, 2026 | [doi:10.5281/zenodo.25399477](https://doi.org/10.5281/zenodo.25399477) |
 | *From Policy to Enforcement: Independent Runtime Authorization in Agentic AI Systems — Supplement III* | 1.0.0 | December 21, 2026 | [doi:10.5281/zenodo.25498778](https://doi.org/10.5281/zenodo.25498778) · [Report and evidence](research/supplements/RADAR-SUP-2026-003/REPORT.md) |
 | *Governance Invariance: Preserving Authorized Operational Boundaries Across Evolving AI Systems — Supplement IV* | 1.0.0 | December 25, 2026 | [doi:10.5281/zenodo.25619501](https://doi.org/10.5281/zenodo.25619501) · [Report and evidence](research/supplements/RADAR-SUP-2026-004/REPORT.md) |
+| *Protect What You Have: Governance Invariance Across Legacy Infrastructure Modernization — Supplement V* | 1.0.0 | December 29, 2026 | [doi:10.5281/zenodo.25757598](https://doi.org/10.5281/zenodo.25757598) · [Report and briefs](research/supplements/RADAR-SUP-2026-005/REPORT.md) |
 
 Supplement I is a distinct research report related to, but not a new version of, the original RADAR publication. The RADAR v1.0 specification and its DOI-linked artifacts remain unchanged.
 
