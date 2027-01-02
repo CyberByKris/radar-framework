@@ -71,6 +71,8 @@ Classification depends on actual impact, including asset criticality, sensitivit
 
 ## Research publications
 
+[January 2027 Research Impact Report — Research Engagement Baseline](research-impact/2027/CBK-RIR-2027-001.md)
+
 | Publication | Version | Date | Authoritative record |
 |---|---:|---|---|
 | *RADAR: A Reference Architecture for Governed and Accountable Agentic AI Systems* | 1.0 | November 26, 2026 | [doi:10.5281/zenodo.24569653](https://doi.org/10.5281/zenodo.24569653) |
